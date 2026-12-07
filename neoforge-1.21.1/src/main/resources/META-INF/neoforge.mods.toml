@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="ARR"
+
+[[mods]]
+modId="tbsmenu"
+version="${file.jarVersion}"
+displayName="TBS Menu"
+description='''Random art, glitching logo and music in the Title Screen inspired by The Broken Script.'''
+
+[[mixins]]
+config="tbsmenu.neoforge.mixins.json"
+
+[[dependencies.tbsmenu]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.tbsmenu]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="CLIENT"

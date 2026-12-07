@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "tbsmenu",
+  "version": "${version}",
+  "name": "TBS Menu",
+  "description": "Random art, glitching logo and music in the Title Screen inspired by The Broken Script.",
+  "authors": ["Custom"],
+  "license": "ARR",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.tbsmenu.fabric.TbsMenuFabricClient"]
+  },
+  "mixins": ["tbsmenu.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

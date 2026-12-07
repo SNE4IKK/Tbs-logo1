@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.tbsmenu.neoforge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TitleScreenMixin",
+    "LogoRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

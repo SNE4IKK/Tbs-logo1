@@ -1,0 +1,23 @@
+{
+  "music.menu": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "tbsmenu:music/menu1",
+        "stream": true
+      },
+      {
+        "name": "tbsmenu:music/menu2",
+        "stream": true
+      },
+      {
+        "name": "tbsmenu:music/menu3",
+        "stream": true
+      },
+      {
+        "name": "tbsmenu:music/menu4",
+        "stream": true
+      }
+    ]
+  }
+}
